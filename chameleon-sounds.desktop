@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Chameleon Sounds
+GenericName=Sound Library
+Comment=Find sound effects and music in your library by their metadata
+Exec=chameleon-sounds
+Icon=chameleon-sounds
+Terminal=false
+Categories=AudioVideo;Audio;Qt;KDE;
+Keywords=chameleon;sound effects;sfx;samples;library;search;waveform;audition;ucs;metadata;
+StartupNotify=true

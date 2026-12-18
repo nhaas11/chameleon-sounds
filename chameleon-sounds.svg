@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0c2d2f"/>
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5fd4a0"/>
+      <stop offset="1" stop-color="#7cc7ff"/>
+    </linearGradient>
+  </defs>
+  <!-- a compact waveform -->
+  <g fill="url(#wave)">
+    <rect x="10" y="29" width="3" height="6" rx="1.5"/>
+    <rect x="15" y="25" width="3" height="14" rx="1.5"/>
+    <rect x="20" y="19" width="3" height="26" rx="1.5"/>
+    <rect x="25" y="23" width="3" height="18" rx="1.5"/>
+    <rect x="30" y="14" width="3" height="36" rx="1.5"/>
+    <rect x="35" y="21" width="3" height="22" rx="1.5"/>
+    <rect x="40" y="26" width="3" height="12" rx="1.5"/>
+  </g>
+  <!-- and a magnifier: finding the sound -->
+  <circle cx="44" cy="40" r="8" fill="none" stroke="#e8f5f0" stroke-width="3.2"/>
+  <line x1="49.8" y1="45.8" x2="55" y2="51" stroke="#e8f5f0" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
