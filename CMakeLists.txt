@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(chameleon-sounds VERSION 0.1 LANGUAGES CXX)
+project(chameleon-sounds VERSION 0.1.1 LANGUAGES CXX)
 
 set(QT_MIN_VERSION 6.5)
 set(KF_MIN_VERSION 6.0)
@@ -42,6 +42,7 @@ target_link_libraries(chameleon-sounds PRIVATE chameleon-sounds-core
 
 install(TARGETS chameleon-sounds ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
 install(FILES chameleon-sounds.desktop DESTINATION ${KDE_INSTALL_APPDIR})
+install(FILES tech.gumshoe.ChameleonSounds.metainfo.xml DESTINATION ${KDE_INSTALL_METAINFODIR})
 install(FILES chameleon-sounds.svg DESTINATION ${KDE_INSTALL_FULL_ICONDIR}/hicolor/scalable/apps)
 
 if(BUILD_TESTING)

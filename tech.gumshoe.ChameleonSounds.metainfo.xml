@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Gumshoe.Tech -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<component type="desktop-application">
+  <id>tech.gumshoe.ChameleonSounds</id>
+  <launchable type="desktop-id">chameleon-sounds.desktop</launchable>
+  <name>Chameleon Sounds</name>
+  <summary>Find sound effects and music in your library by their metadata</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="tech.gumshoe">
+    <name>Gumshoe.Tech</name>
+  </developer>
+  <description>
+    <p>
+      A colourful sound library browser for KDE Plasma. Point it at the folders with your sound
+      effects and music; it finds every sound by its name, its folders and the metadata inside the
+      file, shows a compact waveform for each, and plays it as you move through the list.
+    </p>
+    <p>It searches:</p>
+    <ul>
+      <li>the metadata CSV files many sound libraries ship (Soundminer columns)</li>
+      <li>ID3 and RIFF INFO tags, broadcast-wave descriptions, iXML and XMP</li>
+      <li>UCS file names and category IDs</li>
+      <li>tempo and key in file names, and the vendor and pack folders</li>
+    </ul>
+    <p>
+      Drag a sound straight into your video editor, DAW or a folder. The panel's media controls and
+      your media keys control playback.
+    </p>
+  </description>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+  </categories>
+  <keywords>
+    <keyword>sound effects</keyword>
+    <keyword>sfx</keyword>
+    <keyword>samples</keyword>
+    <keyword>UCS</keyword>
+    <keyword>waveform</keyword>
+  </keywords>
+  <url type="homepage">https://github.com/nhaas11/chameleon-sounds</url>
+  <url type="bugtracker">https://github.com/nhaas11/chameleon-sounds/issues</url>
+  <provides>
+    <binary>chameleon-sounds</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.1" date="2026-12-18">
+      <description>
+        <p>Adds AppStream metadata, so software centres can show the app.</p>
+      </description>
+    </release>
+    <release version="0.1" date="2026-12-17">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>
